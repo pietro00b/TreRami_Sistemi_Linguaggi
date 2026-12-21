@@ -2,7 +2,7 @@
 
 ## Il delay
 
-Un sottopatch `pd delay` ospita sei linee di ritardo, due per ramo. Ciascuna riceve il segnale inviato dal proprio ramo, lo attenua, lo filtra e lo scrive in una linea di ritardo. La rilettura viene inviata contemporaneamente all'uscita del ramo corrispondente e di nuovo al proprio ingresso, generando una coda di ripetizioni che si smorzano.
+Una sottopatch `pd delay` ospita sei linee di ritardo, due per ramo. Ciascuna riceve il segnale inviato dal proprio ramo, lo attenua, lo filtra e lo scrive in una linea di ritardo. La rilettura viene inviata contemporaneamente all'uscita del ramo corrispondente e di nuovo al proprio ingresso, generando una coda di ripetizioni che si smorzano.
 
 Il filtraggio all'interno dell'anello è diverso per ciascun ramo e ne definisce il colore. Il ring ricircola la banda compresa fra 300 Hz e 5 kHz, il modfreq fra 500 Hz e 5 kHz, il noise fra 3 kHz e 5 kHz. I tempi di ritardo sono compresi fra cento e centoventi millisecondi.
 
