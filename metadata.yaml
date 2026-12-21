@@ -1,0 +1,23 @@
+title: "Tre rami"
+author: "Pietro Barale"
+conservatorio: "Conservatorio statale di musica dell'Aquila \"A. Casella\""
+citta: "L'Aquila"
+corso: "Musica Elettronica COME05"
+esame: "Sistemi e linguaggi di programmazione per l'audio e le applicazioni musicali"
+date: "27/10/2026"
+lang: it
+documentclass: article
+fontsize: 12pt
+toc: true
+toc-depth: 2
+toc-title: "Indice"
+csl: styles/consAq-author-date.csl
+# Il testo non contiene citazioni puntuali: le due voci della bibliografia
+# d'esame vengono stampate attraverso nocite.
+nocite: "@bianchi2013, @puckette2015"
+# Le figure hanno didascalia ma non numerazione, come nella versione d'esame.
+header-includes:
+  - \captionsetup[figure]{labelformat=empty}
+mainfont:
+sansfont:
+monofont:

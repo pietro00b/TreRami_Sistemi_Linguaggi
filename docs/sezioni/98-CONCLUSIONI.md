@@ -1,0 +1,9 @@
+# 8. Conclusioni
+
+Il sistema descritto nelle pagine precedenti nasce da una separazione netta fra due cose che in una patch unica tendono a sovrapporsi, lo strumento e la partitura. Pure Data contiene soltanto il meccanismo che produce il suono mentre Reaper contiene soltanto la sua evoluzione nel tempo. Il confine fra i due passa per un bus MIDI, e il protocollo che lo attraversa è composto da due soli tipi di messaggio, il control change, che descrive uno stato continuo, e la nota che segnala un evento. Ogni parametro del sistema è stato classificato secondo questa distinzione.
+
+Da questa scelta discendono le proprietà più utili dello strumento. L'indirizzamento per canale e numero di control change rende ogni ramo raggiungibile senza ambiguità e consente di aggiungere un parametro senza toccare gli altri. Le scale esponenziali comuni fanno sì che lo stesso gesto, un'automazione che sale da 0 a 127, produca lo stesso tipo di movimento percettivo sulle frequenze, sui fattori di merito e sui periodi dei metronomi, qualunque sia il ramo a cui appartiene. Il vocabolario unico degli inviluppi permette di scrivere l'articolazione una volta sola e di riusarla ovunque. Il risultato è che i tre generatori, pur basati su meccanismi di sintesi diversi, si comportano come tre registri di un unico strumento e non come tre patch messe accanto.
+
+I tre rami restano comunque riconoscibili per la famiglia di suoni che producono, e questo è un effetto diretto della loro struttura interna.
+
+Rimangono alcuni limiti. Alcuni parametri del primo ramo non sono ancora esposti come control change e restano regolabili solo a mano. I feedback nella sottopatch `pd delay` al momento non sono automatizzati. Sono tutti punti risolvibili all'interno dell'impianto già costruito, senza rimetterne in discussione la logica.
